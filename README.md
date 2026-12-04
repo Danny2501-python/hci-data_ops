@@ -1,6 +1,9 @@
 # HciCode
 
-![Multiple data streams flowing into a lakehouse](assets/project-cover.webp)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/project-cover-motion.webp">
+  <img src="assets/project-cover.webp" alt="Multiple data streams flowing into a lakehouse">
+</picture>
 
 ## data_ops
 
