@@ -1,5 +1,7 @@
 # HciCode
 
+![Multiple data streams flowing into a lakehouse](assets/project-cover.webp)
+
 ## data_ops
 
 `data_ops` là dự án **data engineering / ELT** chịu trách nhiệm ingest và xử lý dữ liệu cho hệ thống data lakehouse của tập đoàn (nhiều brand/công ty như Kangnam, SCI, Huong Hoa, PR, VDE...). Đây là tập hợp các **Airflow DAG + Python ETL scripts**, không phải một ứng dụng deploy độc lập: code được rsync lên NFS share và chạy dưới dạng Kubernetes pod bởi một Airflow instance bên ngoài repo.
@@ -52,3 +54,8 @@ Không có build/test step. Push vào `main` sẽ trigger Gitea Actions rsync `d
 - Chưa có test tự động; một số script CareSoft có bản trùng lặp theo brand (hậu tố `_thv`) thay vì tham số hoá.
 
 ---
+
+## HCI platform components
+
+- [dbt models and analytics serving](https://github.com/Danny2501-python/hci-data_serving)
+- [Kubernetes infrastructure](https://github.com/Danny2501-python/hci-infrastructure)
